@@ -1,4 +1,4 @@
-# Balkan Radar
+# Radar Detektor
 
 Offline Android aplikacija za upozoravanje na fiksne radare i kamere za brzinu (Srbija, BiH, Crna Gora, Hrvatska, Severna Makedonija).
 
